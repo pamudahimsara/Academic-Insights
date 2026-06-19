@@ -1,0 +1,6 @@
+{
+  "name": "Academic Insights",
+  "description": "An intelligent academic performance analytics platform designed to help students track marks, analyze strengths and weaknesses, receive automated recommondations, and organize study goals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
